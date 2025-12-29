@@ -1,0 +1,25 @@
+# Backend
+venv/
+.venv/
+__pycache__/
+*.pyc
+temp/
+*.log
+.env
+.ipynb_checkpoints/
+
+# Models & Large Data
+# (Don't push models, the requirements.txt will download them on other machines)
+models/
+.cache/
+huggingface/
+
+# Frontend
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# System
+.idea/
+.vscode/
